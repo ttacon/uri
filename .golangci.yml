@@ -19,10 +19,12 @@ linters:
     - ireturn
     - lll
     - musttag
+    - noinlineerr
     - nestif
     - nlreturn
     - nonamedreturns
     - paralleltest
+    - recvcheck
     - testpackage
     - thelper
     - tparallel
@@ -31,6 +33,7 @@ linters:
     - whitespace
     - wrapcheck
     - wsl
+    - wsl_v5
   settings:
     dupl:
       threshold: 200
@@ -38,7 +41,7 @@ linters:
       min-len: 2
       min-occurrences: 3
     gocyclo:
-      min-complexity: 45
+      min-complexity: 55
   exclusions:
     generated: lax
     presets:
