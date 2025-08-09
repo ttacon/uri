@@ -1,10 +1,10 @@
 module github.com/fredbi/uri
 
-go 1.19
+go 1.19.0
 
 require (
 	github.com/pkg/profile v1.7.0
-	github.com/stretchr/testify v1.8.4
+	github.com/stretchr/testify v1.10.0
 )
 
 require (
